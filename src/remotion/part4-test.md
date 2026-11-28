@@ -146,24 +146,14 @@ CI 每次都是全新机器，不预热就要重下约 100 MB 的 Chrome Headles
 推导：把「画面本身」的回归交给 4.1 的「三查」人工逐帧检查，机器只做它擅长的断言。回指：12.3。
 </details>
 
-**T15**：`npx remotion versions` 查什么？升级为什么不能随手跑 `npm update`？
+**T15**：`npx remotion versions` 查什么？升级为什么不能随手跑 `npm update`？License 合规三问是什么？
 
 <details>
 <summary>答案</summary>
 
-`versions` 逐包报告 `remotion` 与 `@remotion/*` 生态包的版本差，并检查 `zod`、`mediabunny` 等附属包是否用了推荐版本（全对时输出 `All packages have the correct version.`）。不能随手升级，是因为 Remotion 的 changelog 节奏很快，patch 版也可能改变渲染行为；官方明确不建议用 `npm update` 代替——它会把项目里所有依赖一起升级。
+`versions` 逐包报告 `remotion` 与 `@remotion/*` 生态包的版本差，并检查 `zod`、`mediabunny` 等附属包是否用了推荐版本（全对时输出 `All packages have the correct version.`）。不能随手升级，是因为 Remotion 的 changelog 节奏很快，patch 版也可能改变渲染行为；官方明确不建议用 `npm update` 代替——它会把项目里所有依赖一起升级。License 合规三问：团队多大（个人与 ≤3 人公司免费，更大团队需商业授权）、在哪渲染（本地与 CI 走免费/商业授权即可；云端渲染需要商业授权的团队须以 **Automators 授权**覆盖）、`licenseKey` 配了吗（4.0.409 起 `renderMedia`/`renderStill`/Lambda 都支持，符合免费条款的传 `"free-license"`，密钥走环境变量与 secrets，不进仓库）。
 
-推导：升级的正确姿势是七步：锁版本 → 读 changelog → `remotion upgrade` → 跑单测 → 跑冒烟 → 同步 CI 缓存 key → 提交。回指：12.4。
-</details>
-
-**T16**：License 合规三问是什么？云端渲染有什么额外要求？
-
-<details>
-<summary>答案</summary>
-
-三问：团队多大（个人与 ≤3 人公司免费，更大团队需商业授权）、在哪渲染（本地与 CI 走免费/商业授权即可；云端渲染需要商业授权的团队须以 **Automators 授权**覆盖）、`licenseKey` 配了吗（4.0.409 起 `renderMedia`/`renderStill`/Lambda 都支持，符合免费条款的传 `"free-license"`，密钥走环境变量与 secrets，不进仓库）。
-
-推导：授权是选型时就算进总账的成本，不是上线前才发现的问题。回指：12.4。
+推导：升级的正确姿势是七步：锁版本 → 读 changelog → `remotion upgrade` → 跑单测 → 跑冒烟 → 同步 CI 缓存 key → 提交；授权是选型时就算进总账的成本，不是上线前才发现的问题。回指：12.4。
 </details>
 
 ---

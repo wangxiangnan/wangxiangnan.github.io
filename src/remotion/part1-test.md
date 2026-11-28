@@ -53,7 +53,7 @@
 <details>
 <summary>答案</summary>
 
-返回 `fps`、`width`、`height`、`durationInFrames` 四样。不能写死 fps：改一次 60fps，所有按写死的 30 换算的逻辑就会慢一倍——画面不报错，只是节奏全错，等成片才发现就晚了。
+返回 `fps`、`width`、`height`、`durationInFrames` 四样。不能写死 fps：改一次 60fps，所有按写死的 30 换算的逻辑就会快一倍——同样一秒里帧号多涨一倍，`t` 跟着多涨一倍，画面不报错，只是节奏全错，等成片才发现就晚了。
 
 推导：fps 是「秒与帧的汇率」，代码里出现常数就等于把汇率钉死；配置会变，常数不会跟着变。回指：1.3。
 </details>
