@@ -55,6 +55,7 @@ export default withMermaid({
           { text: "深入理解Flutter主题", link: "/flutter/flutter-theme" },
           { text: "React 完全教程", link: "/react/ch00" },
           { text: "Remotion 完全教程", link: "/remotion/ch00" },
+          { text: "UI 设计规范完全教程", link: "/design-system/ch00" },
           {
             text: "移动端像素与viewport完全解析",
             link: "/pixels-viewport/ch00",
@@ -868,6 +869,30 @@ export default withMermaid({
             { text: "第十二章 工程化纵深——多组合、CI、测试与合规", link: "/remotion/ch12" },
             { text: "Part 4 自测", link: "/remotion/part4-test" },
             { text: "全书毕业测试", link: "/remotion/final-test" },
+          ],
+        },
+      ],
+
+      "/design-system/": [
+        {
+          text: "UI 设计规范完全教程",
+          items: [
+            { text: "第0章 UI 设计规范概览", link: "/design-system/ch00" },
+            { text: "第一章 视觉四原则：对比、层级、对齐、留白", link: "/design-system/ch01" },
+            { text: "第二章 色彩：从色相到语义", link: "/design-system/ch02" },
+            { text: "第三章 token 命名与分层", link: "/design-system/ch03" },
+            { text: "Part 1 自测", link: "/design-system/part1-test" },
+            { text: "第四章 状态与反馈：界面怎么回答「刚才发生了什么」", link: "/design-system/ch04" },
+            { text: "第五章 表单与录入：让人一次填对", link: "/design-system/ch05" },
+            { text: "第六章 表格与数据展示：200 条订单怎么扫完", link: "/design-system/ch06" },
+            { text: "第七章 导航与布局：把人带到该去的地方", link: "/design-system/ch07" },
+            { text: "第八章 动效与无障碍：动得有意义，静得可用", link: "/design-system/ch08" },
+            { text: "Part 2 自测", link: "/design-system/part2-test" },
+            { text: "第九章 设计评审清单：把争论变成检查项", link: "/design-system/ch09" },
+            { text: "第十章 变更流程与版本：规范怎么改才不崩", link: "/design-system/ch10" },
+            { text: "第十一章 案例沉淀：从一次改动到一条规则", link: "/design-system/ch11" },
+            { text: "全书毕业测试", link: "/design-system/final-test" },
+            { text: "附录 品牌资产：logo、主题色与吉祥物", link: "/design-system/brand" },
           ],
         },
       ],
