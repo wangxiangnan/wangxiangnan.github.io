@@ -67,7 +67,7 @@ export default withMermaid({
         text: "后端",
         items: [
           { text: "Go语言", link: "/golang/ch01" },
-          { text: "NodeJS语言", link: "/nodejs/ch01" },
+          { text: "Node.js 完全教程", link: "/nodejs/ch00" },
           { text: "Redis 完全教程", link: "/redis/ch00" },
           { text: "Mysql 完全教程", link: "/mysql/ch00" },
           { text: "Sqlite 完全教程", link: "/sqlite/ch01" },
@@ -1434,8 +1434,12 @@ export default withMermaid({
 
       "/nodejs/": [
         {
-          text: "NodeJS 完全教程",
+          text: "Node.js 完全教程",
           items: [
+            {
+              text: "第0章 目录与心智模型",
+              link: "/nodejs/ch00",
+            },
             {
               text: "第一章 启程——Node.js 是什么 & 环境搭建",
               link: "/nodejs/ch01",
@@ -1445,6 +1449,7 @@ export default withMermaid({
             { text: "第四章 异步编程（下）", link: "/nodejs/ch04" },
             { text: "第五章 npm 与包管理", link: "/nodejs/ch05" },
             { text: "第六章 TypeScript + Node.js", link: "/nodejs/ch06" },
+            { text: "Part 1 自测", link: "/nodejs/part1-test" },
             { text: "第七章 文件系统(fs)", link: "/nodejs/ch07" },
             { text: "第八章 Stream", link: "/nodejs/ch08" },
             { text: "第九章 Buffer 与二进制", link: "/nodejs/ch09" },
@@ -1452,6 +1457,7 @@ export default withMermaid({
             { text: "第十一章 网络编程", link: "/nodejs/ch11" },
             { text: "第十二章 子进程与集群", link: "/nodejs/ch12" },
             { text: "第十三章 错误处理与调试", link: "/nodejs/ch13" },
+            { text: "Part 2 自测", link: "/nodejs/part2-test" },
             { text: "第十四章 HTTP模块", link: "/nodejs/ch14" },
             { text: "第十五章 Express.js", link: "/nodejs/ch15" },
             { text: "第十六章 Koa.js", link: "/nodejs/ch16" },
@@ -1461,6 +1467,7 @@ export default withMermaid({
               text: "第十九章 RESTful API设计与最佳实践",
               link: "/nodejs/ch19",
             },
+            { text: "Part 3 自测", link: "/nodejs/part3-test" },
             { text: "第二十章 性能调优", link: "/nodejs/ch20" },
             { text: "第二十一章 Worker Threads", link: "/nodejs/ch21" },
             { text: "第二十二章 数据库集成", link: "/nodejs/ch22" },
@@ -1470,6 +1477,8 @@ export default withMermaid({
               link: "/nodejs/ch24",
             },
             { text: "第二十五章 全栈实战", link: "/nodejs/ch25" },
+            { text: "Part 4 自测", link: "/nodejs/part4-test" },
+            { text: "全书毕业测试", link: "/nodejs/final-test" },
           ],
         },
       ],
